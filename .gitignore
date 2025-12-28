@@ -1,0 +1,41 @@
+# --- IDE and Editor Directories ---
+.idea/
+.vscode/
+cmake-build-debug/
+cmake-build-release/
+
+# --- Build and Compilation Output ---
+build/
+bin/
+lib/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.cmake
+
+# --- Compiled Object Files ---
+*.o
+*.obj
+
+# --- Executable Binary ---
+swarm_logic
+
+# --- ArduPilot SITL Generated Files ---
+# These are generated during simulation and should not be version controlled
+logs/
+terrain/
+storage
+eeprom.bin
+
+# --- Telemetry and Log Files ---
+*.tlog
+*.tlog.raw
+*.rlog
+
+# --- Parameter Files ---
+*.parm
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
